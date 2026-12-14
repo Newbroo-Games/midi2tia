@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
+# What the tool generates: previews, reports, test output
+*.wav
+out/

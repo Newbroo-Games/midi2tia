@@ -1,0 +1,2 @@
+# Skydive, looped, for the demo ROM: python midi2tia.py --songs songs/skydive.txt --rom
+Skydive.mid --melody 1,4 --bass 2 --drums 3 --loop --name "Skydive (looped)"

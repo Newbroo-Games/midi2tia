@@ -1,0 +1,4 @@
+# Three short examples in one data file: python midi2tia.py --songs songs/examples.txt --rom
+"Old French Song.mid" --melody 1 --bass 2 --bars 1-8,21-24,29-32 --fpq 44 --env-mel sing_m --env-bass soft_b --tail 50
+Tambourin.mid --melody 1 --bass 2 --bars 9-23,8-8 --fpq 20 --env-mel harp_m --env-bass drum_b --tail 30
+"Unidentified Flying Scotsman.mid" --melody 1 --bass 3 --bars 2-9 --name Scotsman
