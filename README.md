@@ -9,7 +9,7 @@ pitches the 2600's sound chip (the TIA) can make. It writes:
   it goes anywhere near a ROM;
 - **a report** of how far each note lands from its true pitch, and what the song costs in bytes;
 - **the song as data** for one small 6502 player (`player/`) that any game can include;
-- **a 4K demo ROM** of your songs, if you ask for one.
+- **a 4K demo ROM** of your songs, if you need one (you do).
 
 The player never changes. Every note in the data carries its own sound register values, so any
 song midi2tia makes plays on the same player.
